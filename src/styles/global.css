@@ -1,0 +1,52 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-canvas: #FAF8FC;
+  --color-surface: #FFFFFF;
+  --color-lilac: #F3EDFA;
+  --color-brand: #3B1F5E;
+  --color-brand-hover: #2A1545;
+  --color-coral: #B83B2A;
+  --color-coral-hover: #992D1E;
+  --color-ink: #1A1325;
+  --color-muted: #544B63;
+
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --radius-quiz: 1.75rem;
+  --radius-option: 1rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+  }
+}
+
+.shadow-quiz {
+  box-shadow: 0 24px 48px -16px rgba(59, 31, 94, 0.10);
+}
+
+.below-fold {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
+}
